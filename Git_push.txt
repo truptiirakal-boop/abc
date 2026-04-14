@@ -1,0 +1,657 @@
+1. creating the repo and working on it
+
+git init
+
+--> initialization
+
+git clone <github repo link>
+
+--> cloning repo
+
+cd repo_name
+
+--> changing the directory
+
+echo " content " > filename.filetype
+
+--> creates a files with content
+
+touch filename.filetype
+
+-->creates a file
+
+nano filename.filetype
+
+--> create a file and opens a terminal to add content
+--> control s to save
+--> control x to exit terminal
+
+cat filename.filetype
+
+--> views the content inside the file
+
+git add filename.filetype
+
+--> stages one file
+
+git add .
+
+--> stages multiple files.
+
+git commit -m "message"
+
+--> commits te changes
+
+git push origin main
+
+--> pushes the changes in server repository
+
+
+
+
+
+2. second day   
+
+
+Datamites@DESKTOP-OILISKB MINGW64 ~ (master)
+$ git init
+Reinitialized existing Git repository in C:/Users/Datamites/.git/
+
+Datamites@DESKTOP-OILISKB MINGW64 ~ (master)
+$ git clone https://github.com/truptiirakal-boop/cat.git
+Cloning into 'cat'...
+warning: You appear to have cloned an empty repository.
+
+Datamites@DESKTOP-OILISKB MINGW64 ~ (master)
+$ cd cat
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ echo "sdmjygsdusdtksdyfgbsdmygfs" > f1.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ echo "asNhsdkfuygbasfgesj,ikdjuwe" > f2.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ cat f1.txt
+sdmjygsdusdtksdyfgbsdmygfs
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ cat f2.txt
+asNhsdkfuygbasfgesj,ikdjuwe
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git add .
+warning: in the working copy of 'f1.txt', LF will be replaced by CRLF the next
+time Git touches it
+warning: in the working copy of 'f2.txt', LF will be replaced by CRLF the next
+time Git touches it
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git commit -m "creation of files"
+[main (root-commit) e92da3b] creation of files
+ 2 files changed, 2 insertions(+)
+ create mode 100644 f1.txt
+ create mode 100644 f2.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git push origin main
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (4/4), 311 bytes | 77.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/truptiirakal-boop/cat.git
+ * [new branch]      main -> main
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git pull origin main
+From https://github.com/truptiirakal-boop/cat
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git checkout main
+Already on 'main'
+Your branch is up to date with 'origin/main'.
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git checkout -b "b1"
+Switched to a new branch 'b1'
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b1)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git checkout -b "b2"
+Switched to a new branch 'b2'
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b2)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git checkout -b "b3"
+Switched to a new branch 'b3'
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b3)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git branch
+  b1
+  b2
+  b3
+* main
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git switch b1
+Switched to branch 'b1'
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b1)
+$ git branch
+* b1
+  b2
+  b3
+  main
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b1)
+$ ls
+f1.txt  f2.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b1)
+$ echo "sdhgausyfegtw8fyw;eoruf;ernwufw" > f3.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b1)
+$ git add f3.txt
+warning: in the working copy of 'f3.txt', LF will be replaced by CRLF the next
+time Git touches it
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b1)
+$ git commit -m "branch1 with f3 file"
+[b1 0a50615] branch1 with f3 file
+ 1 file changed, 1 insertion(+)
+ create mode 100644 f3.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b1)
+$ git push origin b1
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 336 bytes | 336.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'b1' on GitHub by visiting:
+remote:      https://github.com/truptiirakal-boop/cat/pull/new/b1
+remote:
+To https://github.com/truptiirakal-boop/cat.git
+ * [new branch]      b1 -> b1
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b1)
+$ git pull origin main
+From https://github.com/truptiirakal-boop/cat
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b1)
+$ git switch b2
+Switched to branch 'b2'
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b2)
+$ echo
+
+"
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b2)
+$ echo " jaBGDYUSAYDFSEU YDTE IOSDULNU9DOWE" > f4.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b2)
+$ git add f4.txt
+warning: in the working copy of 'f4.txt', LF will be replaced by CRLF the next
+time Git touches it
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b2)
+$ git commit -m "branch2 with f4"
+[b2 79e1370] branch2 with f4
+ 1 file changed, 1 insertion(+)
+ create mode 100644 f4.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b2)
+$ git push origin b2
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 337 bytes | 337.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'b2' on GitHub by visiting:
+remote:      https://github.com/truptiirakal-boop/cat/pull/new/b2
+remote:
+To https://github.com/truptiirakal-boop/cat.git
+ * [new branch]      b2 -> b2
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b2)
+$ git pull origin main
+From https://github.com/truptiirakal-boop/cat
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b2)
+$ git switch b3
+Switched to branch 'b3'
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b3)
+$ echo "sjhfgasufwite76rwe7b 6ftbisluyl9e78dy" > f5.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b3)
+$ git add f5.txt
+warning: in the working copy of 'f5.txt', LF will be replaced by CRLF the next
+time Git touches it
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b3)
+$ git commit -m "branch 3 with f5"
+[b3 27d9cb1] branch 3 with f5
+ 1 file changed, 1 insertion(+)
+ create mode 100644 f5.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b3)
+$ git push origin b3
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 340 bytes | 340.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'b3' on GitHub by visiting:
+remote:      https://github.com/truptiirakal-boop/cat/pull/new/b3
+remote:
+To https://github.com/truptiirakal-boop/cat.git
+ * [new branch]      b3 -> b3
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b3)
+$ git pull origin main
+From https://github.com/truptiirakal-boop/cat
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b3)
+$ ls
+f1.txt  f2.txt  f5.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (b3)
+$ git switch main
+Merge branch 'b2'
+
+
+
+
+
+
+
+
+
+
+
+Merge branch 'b3'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Merge made by the 'ort' strategy.
+ f5.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 f5.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ ls
+f1.txt  f2.txt  f3.txt  f4.txt  f5.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git add .
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git commit -m "merged"
+On branch main
+Your branch is ahead of 'origin/main' by 5 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git push origin main
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 589 bytes | 589.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), done.
+To https://github.com/truptiirakal-boop/cat.git
+   e92da3b..3afa865  main -> main
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git pull origin main
+From https://github.com/truptiirakal-boop/cat
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git log
+commit 3afa86500bd3cdd585584dbc1277a01840fc769d (HEAD -> main, origin/main)
+Merge: 17b1c14 27d9cb1
+Author: truptiirakal-boop <trupti.irakal@skillfloor.in>
+Date:   Tue Apr 14 12:22:12 2026 +0530
+
+    Merge branch 'b3'
+
+commit 17b1c140b8e237ac3d2e77ab32dfed7da31cb775
+Merge: 0a50615 79e1370
+Author: truptiirakal-boop <trupti.irakal@skillfloor.in>
+Date:   Tue Apr 14 12:20:19 2026 +0530
+
+    Merge branch 'b2'
+
+commit 27d9cb19265bc9e6ef1edaebb5723afe8ce81610 (origin/b3, b3)
+Author: truptiirakal-boop <trupti.irakal@skillfloor.in>
+Author: truptiirakal-boop <trupti.irakal@skillfloor.in>
+Author: truptiirakal-boop <trupti.irakal@skillfloor.in>
+commit 3afa86500bd3cdd585584dbc1277a01840fc769d (HEAD -> main, origin/main)
+Merge: 17b1c14 27d9cb1
+Author: truptiirakal-boop <trupti.irakal@skillfloor.in>
+Date:   Tue Apr 14 12:22:12 2026 +0530
+
+    Merge branch 'b3'
+
+commit 17b1c140b8e237ac3d2e77ab32dfed7da31cb775
+Merge: 0a50615 79e1370
+Author: truptiirakal-boop <trupti.irakal@skillfloor.in>
+Date:   Tue Apr 14 12:20:19 2026 +0530
+
+    Merge branch 'b2'
+
+commit 27d9cb19265bc9e6ef1edaebb5723afe8ce81610 (origin/b3, b3)
+Author: truptiirakal-boop <trupti.irakal@skillfloor.in>
+Date:   Tue Apr 14 12:14:40 2026 +0530
+
+    branch 3 with f5
+
+commit 79e1370fb95f8c32506ac29f256424238b25e142 (origin/b2, b2)
+
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git log --oneline
+3afa865 (HEAD -> main, origin/main) Merge branch 'b3'
+17b1c14 Merge branch 'b2'
+27d9cb1 (origin/b3, b3) branch 3 with f5
+79e1370 (origin/b2, b2) branch2 with f4
+0a50615 (origin/b1, b1) branch1 with f3 file
+e92da3b creation of files
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git show e92da3b
+commit e92da3bbcba967499664e6eca15da8d175f762e6
+Author: truptiirakal-boop <trupti.irakal@skillfloor.in>
+Date:   Tue Apr 14 11:52:24 2026 +0530
+
+    creation of files
+
+diff --git a/f1.txt b/f1.txt
+new file mode 100644
+index 0000000..26a0fc8
+--- /dev/null
++++ b/f1.txt
+@@ -0,0 +1 @@
++sdmjygsdusdtksdyfgbsdmygfs
+diff --git a/f2.txt b/f2.txt
+new file mode 100644
+index 0000000..d02872b
+--- /dev/null
++++ b/f2.txt
+@@ -0,0 +1 @@
++asNhsdkfuygbasfgesj,ikdjuwe
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ ls
+f1.txt  f2.txt  f3.txt  f4.txt  f5.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ nano f5.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ cat f5.txt
+sjhfgasufwite76rwe7b 6ftbisluyl9e78dy
+mabsiyffwelyw0er97we0r8ew0
+wfoisdhlnfiweyfwe
+wohifdoiusbdioewfye
+iuatsfniSIDSUFYSDIBY
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ echo "unakgdktwe7bd8we7tr9wieyf,eqkjgbdki7TDKB WUBETYD" >> f4.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ cat f4.txt
+ jaBGDYUSAYDFSEU YDTE IOSDULNU9DOWE
+unakgdktwe7bd8we7tr9wieyf,eqkjgbdki7TDKB WUBETYD
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git add f4.txt
+warning: in the working copy of 'f4.txt', LF will be replaced by CRLF the next
+time Git touches it
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git add f5.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git commit -m "updating f4 and f5"
+[main 20e4855] updating f4 and f5
+ 2 files changed, 5 insertions(+)
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git push origin main
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 501 bytes | 501.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/truptiirakal-boop/cat.git
+   3afa865..20e4855  main -> main
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git pull origin main
+From https://github.com/truptiirakal-boop/cat
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ ls
+f1.txt  f2.txt  f3.txt  f4.txt  f5.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git rm f5.txt
+rm 'f5.txt'
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ ls
+f1.txt  f2.txt  f3.txt  f4.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git add .
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git commit -m "deleted f5"
+[main f657590] deleted f5
+ 1 file changed, 5 deletions(-)
+ delete mode 100644 f5.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git push origin main
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (2/2), 223 bytes | 111.00 KiB/s, done.
+Total 2 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/truptiirakal-boop/cat.git
+   20e4855..f657590  main -> main
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git lon --oneline
+git: 'lon' is not a git command. See 'git --help'.
+
+The most similar commands are
+        clone
+        log
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git log --oneline
+f657590 (HEAD -> main, origin/main) deleted f5
+20e4855 updating f4 and f5
+3afa865 Merge branch 'b3'
+17b1c14 Merge branch 'b2'
+27d9cb1 (origin/b3, b3) branch 3 with f5
+79e1370 (origin/b2, b2) branch2 with f4
+0a50615 (origin/b1, b1) branch1 with f3 file
+e92da3b creation of files
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git show 20e4855 restore f5.txt
+fatal: ambiguous argument 'restore': unknown revision or path not in the workin
+g tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git help
+usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-laz
+y-fetch]
+           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envv
+ar>]
+           <command> [<args>]
+
+These are common Git commands used in various situations:
+
+start a working area (see also: git help tutorial)
+   clone      Clone a repository into a new directory
+   init       Create an empty Git repository or reinitialize an existing one
+
+work on the current change (see also: git help everyday)
+   add        Add file contents to the index
+   mv         Move or rename a file, a directory, or a symlink
+   restore    Restore working tree files
+   rm         Remove files from the working tree and from the index
+
+examine the history and state (see also: git help revisions)
+   bisect     Use binary search to find the commit that introduced a bug
+   diff       Show changes between commits, commit and working tree, etc
+   grep       Print lines matching a pattern
+   log        Show commit logs
+   show       Show various types of objects
+   status     Show the working tree status
+
+grow, mark and tweak your common history
+   backfill   Download missing objects in a partial clone
+   branch     List, create, or delete branches
+   commit     Record changes to the repository
+   merge      Join two or more development histories together
+   rebase     Reapply commits on top of another base tip
+   reset      Set `HEAD` or the index to a known state
+   switch     Switch branches
+   tag        Create, list, delete or verify tags
+
+collaborate (see also: git help workflows)
+   fetch      Download objects and refs from another repository
+   pull       Fetch from and integrate with another repository or a local branc
+h
+   push       Update remote refs along with associated objects
+
+'git help -a' and 'git help -g' list available subcommands and some
+concept guides. See 'git help <command>' or 'git help <concept>'
+to read about a specific subcommand or concept.
+See 'git help git' for an overview of the system.
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git checkout 20e4855 restore f5.txt
+error: pathspec 'restore' did not match any file(s) known to git
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git checkout 20e4855 f5.txt
+Updated 1 path from 1fd6553
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ ls
+f1.txt  f2.txt  f3.txt  f4.txt  f5.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git add f5.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git commit -m "restored f5"
+[main 009a39e] restored f5
+ 1 file changed, 5 insertions(+)
+ create mode 100644 f5.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git push origin main
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 381 bytes | 381.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/truptiirakal-boop/cat.git
+   f657590..009a39e  main -> main
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git pull origin main
+From https://github.com/truptiirakal-boop/cat
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ git mv f1.txt file1.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$ ls
+f2.txt  f3.txt  f4.txt  f5.txt  file1.txt
+
+Datamites@DESKTOP-OILISKB MINGW64 ~/cat (main)
+$
+
+
+
+
+
